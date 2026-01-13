@@ -1,0 +1,123 @@
+\documentclass[a4paper,10pt]{article}
+
+% ---------------------------------------------------------
+% Basic Packages
+\usepackage[margin=1in]{geometry}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\pagenumbering{gobble}
+
+% ---------------------------------------------------------
+% Custom Commands
+\newcommand{\resumeItem}[1]{\item #1}
+\newcommand{\resumeSubheading}[4]{
+	\textbf{#1} \hfill #2\\
+	\textit{#3} \hfill \textit{#4}\\
+}
+\newcommand{\sectionTitle}[1]{\vspace{6pt}\textbf{\large #1}\vspace{3pt}\\\hrule\vspace{4pt}}
+
+% ---------------------------------------------------------
+\begin{document}
+	
+	% ---------------- Header ----------------
+	\begin{center}
+		{\LARGE \textbf{Ala ZOUARI}}\\[4pt]
+		Embedded Software Engineer \\
+		Sfax, Tunisia \, - \, (+216) 97626566 \, - \,
+		\href{mailto:ala.zouari@stud.enis.tn}{ala.zouari@stud.enis.tn} \, - \,
+		\href{https://linkedin.com/in/alazouari}{linkedin.com/in/alazouari}
+	\end{center}
+	
+	% ---------------- Summary ----------------
+	\sectionTitle{Professional Summary}
+	Embedded Software Engineer with 3+ years of experience designing and developing reliable MCU-based embedded systems across industrial and IoT products.
+	Skilled in C/C++, Python, and low-level driver development (STM32, PIC32, i.MX7).
+	Experienced in cloud connectivity (Azure IoT), firmware architecture, and automation.
+	Recognized for improving production efficiency, mentoring junior developers, and collaborating cross-functionally to deliver high-quality firmware on schedule.
+	
+	% ---------------- Work Experience ----------------
+	\sectionTitle{Work Experience}
+	
+	\resumeSubheading{Embedded Software Engineer}{09/2021 -- Present}{habemus! Solutions}{Sfax, Tunisia}
+	
+	\textbf{Leadership and Collaboration}
+	\begin{itemize}[leftmargin=*]
+		\resumeItem{Acted as Scrum facilitator for firmware team; led sprint planning and backlog refinement to align development with customer requirements.}
+		\resumeItem{Mentored junior developers in embedded design and debugging best practices.}
+		\resumeItem{Collaborated with clients and cross-functional hardware and QA teams to define system requirements and ensure delivery quality.}
+	\end{itemize}
+	
+	\textbf{Heat Shrinking System}
+	\begin{itemize}[leftmargin=*]
+		\resumeItem{Improved and tested Board Support Package (BSP) for MCU peripherals including I2C, UART, and SPI.}
+		\resumeItem{Emulated PWM signals using software timers on STM32H7 MCU to control heater temperature precisely.}
+	\end{itemize}
+	
+	\textbf{Hydraulic Crimping System}
+	\begin{itemize}[leftmargin=*]
+		\resumeItem{Developed a flashloader for PIC32 and automated production loading using a Python script, streamlining manufacturing for 2,700+ devices.}
+	\end{itemize}
+	
+	\textbf{Laboratory Device System}
+	\begin{itemize}[leftmargin=*]
+		\resumeItem{Built a GStreamer-based video player on Embedded Linux (i.MX7) to display instructional videos, improving usability for technicians.}
+	\end{itemize}
+	
+	\textbf{Chlorine Dosing System}
+	\begin{itemize}[leftmargin=*]
+		\resumeItem{Optimized BSP integration, increasing module stability and reducing system errors by 25\%.}
+		\resumeItem{Architected a bootloader and OTA firmware update system via BLE and cloud, cutting update time by 40\%.}
+		\resumeItem{Integrated Azure IoT SDK for remote control and telemetry from 500+ deployed devices.}
+		\resumeItem{Designed a Node-RED configuration workflow, reducing customer firmware customization time by 60\%.}
+		\resumeItem{Implemented Modbus TCP/IP protocol, enabling industrial network integration.}
+	\end{itemize}
+	
+	\textbf{Load Sense Ring System}
+	\begin{itemize}[leftmargin=*]
+		\resumeItem{Translated client requirements into epics and features in Azure DevOps, improving traceability and delivery efficiency.}
+		\resumeItem{Developed BSP for SPI, I2C, UART, SW UART, CAN, and RTC.}
+		\resumeItem{Implemented CANopen-inspired protocol for real-time sensor communication.}
+	\end{itemize}
+	
+	\textbf{Automated Testing Framework -- Team Lead}
+	\begin{itemize}[leftmargin=*]
+		\resumeItem{Led the design and implementation of an automated embedded testing framework.}
+		\resumeItem{Managed a team of engineers; defined requirements, prioritized sprints, and reviewed code quality.}
+		\resumeItem{Enabled regression testing automation, reducing manual test time by 35\%.}
+	\end{itemize}
+	
+	% ---------------- Personal Projects ----------------
+	\sectionTitle{Personal Projects}
+	\textbf{Embedded Linux System (2022)}\\
+	Engineered a custom Linux-based OS for ARM platform using Yocto; configured toolchain, bootloader, kernel, and root filesystem with BusyBox.
+	
+	% ---------------- Education ----------------
+	\sectionTitle{Education}
+	\textbf{National School of Engineers of Sfax} \hfill 2018 -- 2021\\
+	Bachelor of Science in Computer Science\\[4pt]
+	\textbf{Preparatory Institute for Engineering Studies of Sfax} \hfill 2016 -- 2018\\
+	Math–Physics Program
+	
+	% ---------------- Skills ----------------
+	\sectionTitle{Technical Skills}
+	\textbf{Programming:} C, C++, Python, JavaScript\\
+	\textbf{Embedded Systems:} STM32, PIC32, i.MX7, Yocto, BLE, Azure IoT SDK, Modbus TCP/IP, CANopen, LwIP\\
+	\textbf{Tools:} CMake, Git, Docker, GoogleTest, Azure DevOps, SVN\\
+	\textbf{Networking:} UART, SPI, I2C, CAN, MQTT, TCP/IP\\
+	\textbf{Methodologies:} Agile/Scrum, Continuous Integration, Firmware Testing Automation\\
+	\textbf{Operating Systems:} Linux, Embedded Linux
+	
+	% ---------------- Languages ----------------
+	\sectionTitle{Languages}
+	English (Professional) \, | \, French (Professional)
+	
+	% ---------------- Certifications ----------------
+	\sectionTitle{Certifications}
+	Software Security \, | \,
+	TOEIC (B2 Level) \, | \,
+	HCIA-AI (01010200180804313549760) \, | \,
+	HCIA-5G (0101038660825808427131409)
+	
+\end{document}
